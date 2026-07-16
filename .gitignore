@@ -1,0 +1,10 @@
+# Root GitIgnore for CO2 Emission Tracker
+
+# Ignore Node.js binary installed by frontend-maven-plugin
+frontend/node/
+
+# Ignore IDE and OS metadata files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
